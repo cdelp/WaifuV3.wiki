@@ -7,4 +7,4 @@ In order to run Waifu Maker V3, you will need:
 [Waifu Maker Setup Video](https://youtu.be/HWitWBDL4mM)
 
 GlassFish instructions:
-![glassfish](https://flic.kr/p/KToQSb)
+[Oracle Glassfish Server](https://docs.oracle.com/cd/E19798-01/821-1770/gioew/)

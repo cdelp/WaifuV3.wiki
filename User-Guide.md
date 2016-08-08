@@ -5,3 +5,6 @@ In order to run Waifu Maker V3, you will need:
 
 **For detailed setup and running instructions please see this video:**
 [Waifu Maker Setup Video](https://youtu.be/HWitWBDL4mM)
+
+GlassFish instructions:
+![GlassFishSetup](https://flic.kr/p/KToQSb)

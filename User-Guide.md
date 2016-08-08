@@ -4,7 +4,7 @@ In order to run Waifu Maker V3, you will need:
 * The SQL table setup code available in this txt file: [DatabaseSchema](https://github.com/cdelp/WaifuV3/blob/master/DatabaseSchema.txt)
 
 **For detailed setup and running instructions please see this video:**
-[Waifu Maker Setup Video](https://youtu.be/HWitWBDL4mM)
+[Waifu Maker Setup](https://youtu.be/bCzaPmntJ2I)
 
 GlassFish instructions:
 [Oracle Glassfish Server](https://docs.oracle.com/cd/E19798-01/821-1770/gioew/)
